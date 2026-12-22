@@ -1,4 +1,4 @@
-# Exploring Regions and Availability Zones in Azure
+# Exploring Regions and Availability Zones in Azure to understand the concept
 
 ## Regions in Azure
 
